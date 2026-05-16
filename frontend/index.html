@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthCare AI</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">HealthCare AI</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#checker">Health Checker</a></li>
+            <li><a href="#foods">Food Recommendations</a></li>
+            <li><a href="#dashboard">Dashboard</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h1>Vitamin Deficiency & Disease Prediction</h1>
+            <p>Analyze symptoms, predict diseases, and get healthy food recommendations.</p>
+            <button onclick="scrollToChecker()">Check Your Health</button>
+        </div>
+    </section>
+
+    <!-- Health Checker -->
+    <section class="checker" id="checker">
+        <h2>Health Checker</h2>
+
+        <div class="form-container">
+
+            <div class="input-group">
+                <label>Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+            </div>
+
+            <div class="input-group">
+                <label>Age</label>
+                <input type="number" id="age" placeholder="Enter age">
+            </div>
+
+            <div class="input-group">
+                <label>Gender</label>
+                <select id="gender">
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Select Symptoms</label>
+                <select id="symptoms" multiple>
+                    <option value="fatigue">Fatigue</option>
+                    <option value="bone_pain">Bone Pain</option>
+                    <option value="hair_fall">Hair Fall</option>
+                    <option value="muscle_cramps">Muscle Cramps</option>
+                    <option value="night_blindness">Night Blindness</option>
+                    <option value="headache">Headache</option>
+                    <option value="weight_loss">Weight Loss</option>
+                    <option value="fever">Fever</option>
+                </select>
+            </div>
+
+            <button class="predict-btn" onclick="predictHealth()">
+                Predict Health Status
+            </button>
+
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results-section">
+        <div class="result-card">
+            <h2>Prediction Result</h2>
+            <div id="result"></div>
+        </div>
+    </section>
+
+    <!-- Food Recommendations -->
+    <section class="foods" id="foods">
+        <h2>Recommended Foods</h2>
+
+        <div class="food-grid">
+
+            <div class="food-card">
+                <h3>Vitamin D</h3>
+                <ul>
+                    <li>Milk</li>
+                    <li>Eggs</li>
+                    <li>Fish</li>
+                    <li>Mushrooms</li>
+                </ul>
+            </div>
+
+            <div class="food-card">
+                <h3>Iron</h3>
+                <ul>
+                    <li>Spinach</li>
+                    <li>Beetroot</li>
+                    <li>Dates</li>
+                    <li>Pomegranate</li>
+                </ul>
+            </div>
+
+            <div class="food-card">
+                <h3>Vitamin A</h3>
+                <ul>
+                    <li>Carrot</li>
+                    <li>Sweet Potato</li>
+                    <li>Broccoli</li>
+                    <li>Pumpkin</li>
+                </ul>
+            </div>
+
+            <div class="food-card">
+                <h3>Protein</h3>
+                <ul>
+                    <li>Chicken</li>
+                    <li>Paneer</li>
+                    <li>Peanuts</li>
+                    <li>Dal</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Dashboard -->
+    <section class="dashboard" id="dashboard">
+        <h2>Health Dashboard</h2>
+
+        <div class="chart-container">
+            <canvas id="healthChart"></canvas>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 HealthCare AI | Vitamin Deficiency & Disease Prediction System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
